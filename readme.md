@@ -21,13 +21,13 @@
 ## Структура репозитория
 
 ```text
-AntProject/
+PCSA-KURS/
 ├── heat3d.h                                   # Параметры сетки, маска геометрии, условие Куранта
 ├── heat3d_cpu.cpp                             # CPU/OpenMP-решатель, верификация, экспорт срезов
 ├── heat3d_cuda.cu                             # CUDA-ядра (v1 global, v2 shared25d, v3 graph)
 ├── run_project.py                             # Сборка, запуск пресетов и замеров масштабирования
 ├── plot_heat3d.py                             # Построение графиков, срезов и GIF-анимации
-├── project_3d_heat_cuda_report_antonov.docx   # Отчёт по курсовому проекту
+├── 3d_cuda_antonov.pdf                        # Отчёт по курсовому проекту
 └── README.md
 ```
 
